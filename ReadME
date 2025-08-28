@@ -1,0 +1,8 @@
+Download these packages using terminal:
+copy and paste this into terminal : npm install express mysql2 path cors
+
+Copy and paste the sql script into mysql as it doesn't do that in vscode.
+
+Static Files Directory: Make sure your HTML and JS files are in a folder named public inside your project directory, since you use express.static(path.join(__dirname, 'public')).
+
+Make sure your HTML and JS files are in a folder named public inside your project directory, since you use express.static(path.join(__dirname, 'public')).
